@@ -1,4 +1,4 @@
-name: Deno app build and testing
+name: Deno app build and testing for Asia Caluori
 
 on:
   push:
